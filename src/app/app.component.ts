@@ -11,7 +11,7 @@ import { AuthService } from './auth.service';
     <header class="site-header">
       <div class="container header-inner">
         <div class="logo">
-          <a href="/" class ="logo-link" aria-label="Home">
+          <a routerLink="/" class ="logo-link" aria-label="Home">
             <span class="logo-mark">⚔️</span>
             <span class="logo-text">rpg<span>character</span>builder</span>
           </a>
